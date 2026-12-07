@@ -1,6 +1,6 @@
-# Fitness
+# NutriSense-AI
 
-Fitness is a full-stack nutrition and fitness tracking application with AI-powered meal recognition and fitness guidance.
+NutriSense-AI is a full-stack nutrition and fitness tracking application with AI-powered meal recognition and fitness guidance.
 
 ## Features
 
@@ -23,7 +23,7 @@ Fitness is a full-stack nutrition and fitness tracking application with AI-power
 ## Project Structure
 
 ```text
-fitness/
+NutriSense-AI/
 ├── Frontend/       React and Vite client
 ├── Backend/        Express API and MongoDB models
 └── Model/          FastAPI food-image classification service
